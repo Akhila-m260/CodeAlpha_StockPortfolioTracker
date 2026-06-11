@@ -1,5 +1,0 @@
-Stock portfolio report
-AAPL-5 shares -$900
-GOOG-2 shares -$300
-MSFT-3 shares -$1260
-Total investment value=$2460
